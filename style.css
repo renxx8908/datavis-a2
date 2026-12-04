@@ -3,3 +3,16 @@ body {
 }
 
 /* YOUR CSS CODE GOES HERE */
+#car-info-layout{
+    display:flex;
+    align-items:flex-start;
+    gap:30px;
+}
+
+#car-details{
+    flex:0 0 350px;
+}
+
+#starplot-section{
+    flex:1;
+}
