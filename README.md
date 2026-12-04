@@ -1,20 +1,27 @@
 # DataVis Assignment 2
 
-This repository contains the bare-bones files to start up and solve the second assignment of the DataVis course at TU Dresden. 
+## My Implementation
 
-It also contains the sample cars.csv dataset -- remember, it contains some errors! 
+This project implements an interactive scatterplot and a star plot
+using D3.js.
 
-## Local development: 
-Pre-requisite: [Node.js](https://nodejs.org/en). Install `serve` using: 
-> npm install serve --global 
+### Interactive Scatterplot
+- X-axis: Horsepower
+- Y-axis: City Miles Per Gallon
+- Color: Car Type
+- Circle size: Retail Price
+- Clicking on a data point displays detailed information about the selected car.
 
-And start the application using 
-> serve -p 8000 
+### Star Plot
+- Displays six attributes of the selected car.
+- Updates dynamically when a different car is selected.
+- Attributes include Engine Size, Cylinders, Horsepower,
+  City MPG, Highway MPG, and Retail Price.
 
-You should then be able to see your website at [http://localhost:8000](http://localhost:8000). 
-
-*Note:* feel free to explore other development environments such as [Vite](https://vite.dev/), [Flask (python)](https://flask.palletsprojects.com/en/stable/), etc. 
-
-## Debugging: 
-Feel free to make extensive use of your browser's development tools! 
-In chrome-based browsers, you can simply use Ctrl+J to open the browser console, which will show all the `console.log` and similar that you write in the code. 
+### Tools
+- HTML
+- CSS
+- JavaScript
+- D3.js v5
+- Visual Studio Code
+- Live Server
